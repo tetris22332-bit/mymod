@@ -1,0 +1,7 @@
+{
+  "parent": "astralbracer:item/astral_bracer",
+  "textures": {
+    "crystal": "astralbracer:item/crystal_2"
+  },
+  "overrides": []
+}
