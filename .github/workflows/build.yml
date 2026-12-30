@@ -15,7 +15,8 @@ jobs:
           curl -fLo mdk.zip https://maven.minecraftforge.net/net/minecraftforge/forge/$V/forge-$V-mdk.zip
           unzip -q mdk.zip -d mdk
           rm -rf mdk/src
-          cp -r src mdk/src
+          unzip -oq astral*.zip 'src/*' -d project
+          cp -r project/src mdk/src
           sed -i 's/^mod_id=.*/mod_id=astralbracer/; s/^mod_group_id=.*/mod_group_id=com.example.astralbracer/' mdk/gradle.properties
           cd mdk
           chmod +x gradlew
